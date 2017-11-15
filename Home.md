@@ -21,3 +21,11 @@ sudo php5enmod xdebug
 Switch to Runner: PHP (built-in web server)
 and click Run in Debug Mode
 
+## Google login
+
+Google account
+Email address: `codetnwest@gmail.com`
+Password: `CodeTN*12345`
+
+https://console.developers.google.com/apis/library?pli=1&creatingProject=true&project=scholarshipfinder-186121
+
