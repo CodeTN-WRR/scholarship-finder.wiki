@@ -17,3 +17,7 @@ xdebug.remote_enable=1
 ```
 sudo php5enmod xdebug
 ```
+
+Switch to Runner: PHP (built-in web server)
+and click Run in Debug Mode
+
