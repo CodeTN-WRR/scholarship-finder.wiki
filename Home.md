@@ -23,10 +23,11 @@ and click Run in Debug Mode
 
 ## Google login
 
-Google account
+### Google account
 Email address: `codetnwest@gmail.com`
 Password: `CodeTN*12345`
 
+### Google API
 https://console.developers.google.com/apis/library?pli=1&creatingProject=true&project=scholarshipfinder-186121
 
 Client ID - `1002827436732-avkn4eo67advgdv9g2nkgum6nvenajgf.apps.googleusercontent.com`
